@@ -1,0 +1,33 @@
+{
+ "n": 3545,
+ "name": "Landscape Photography Shoot Planner",
+ "function": "plans a landscape frames session: total time with buffer, frames per setup and shooting pace",
+ "palette": "#2dd4bf",
+ "layout": "pilltop",
+ "port": 35450,
+ "defaults": [
+  70.0,
+  6.0,
+  18.0,
+  20.0
+ ],
+ "result": [
+  129.6,
+  11.67,
+  21.6,
+  32.41
+ ],
+ "inputs": [
+  "Frames planned",
+  "Setups / scenes",
+  "Minutes per setup",
+  "Buffer (%)"
+ ],
+ "outputs": [
+  "Session minutes (with buffer)",
+  "Frames per setup",
+  "Buffer minutes",
+  "Frames per hour"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M8 100 L46 34 L68 70 L84 46 L112 100Z\" fill=\"#2dd4bf\"/><circle cx=\"92\" cy=\"24\" r=\"11\" fill=\"#2dd4bf\" opacity=\".7\"/></svg>"
+}
